@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "a11y-audit": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/a11y-audit.js"]
+    }
+  }
+}

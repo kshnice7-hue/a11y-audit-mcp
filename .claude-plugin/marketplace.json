@@ -1,0 +1,11 @@
+{
+  "name": "a11y-audit-marketplace",
+  "owner": { "name": "kshnice7-hue" },
+  "plugins": [
+    {
+      "name": "a11y-audit",
+      "source": "./",
+      "description": "WCAG 2.1 AA accessibility audit for URLs and HTML: score, issues with WCAG references, prioritized fix plan."
+    }
+  ]
+}

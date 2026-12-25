@@ -1,0 +1,12 @@
+{
+  "name": "a11y-audit-mcp",
+  "version": "0.1.0",
+  "description": "WCAG 2.1 AA accessibility audit MCP server + Claude Code plugin + CLI. Score any URL or HTML, check contrast, compare competitors. Zero dependencies, no API key.",
+  "bin": { "a11y-audit": "bin/a11y-audit.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src", "skills", ".claude-plugin", ".mcp.json", "glama.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/lib.test.js", "start": "node bin/a11y-audit.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "claude-code", "plugin", "accessibility", "a11y", "wcag", "ada", "audit"],
+  "license": "MIT"
+}

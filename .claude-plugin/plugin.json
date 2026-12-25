@@ -1,0 +1,8 @@
+{
+  "name": "a11y-audit",
+  "version": "0.1.0",
+  "description": "Audit web pages and HTML for WCAG 2.1 AA accessibility issues before shipping: alt text, labels, headings, link names, contrast, landmarks. Score, WCAG references, prioritized fix plan.",
+  "author": { "name": "kshnice7-hue" },
+  "license": "MIT",
+  "keywords": ["mcp", "accessibility", "a11y", "wcag", "ada", "audit"]
+}
